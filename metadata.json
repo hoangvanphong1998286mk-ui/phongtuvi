@@ -1,0 +1,6 @@
+{
+  "name": "Phong tử vi ",
+  "description": "Ứng dụng tra cứu thần số học chuyên sâu với 22 chỉ số vận mệnh, biểu đồ ngày sinh và mũi tên tâm lý.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
